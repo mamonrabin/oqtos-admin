@@ -256,6 +256,7 @@ const getBestSellingProducts = async (limit = 8) => {
   return addReviewStats(result);
 };
 
+ 
 const getNewArrivalProducts = async (limit = 8) => {
   const result = await productModel
     .find({
